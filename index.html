@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tsubies Borehole Drilling | Borehole drilling in Midrand</title>
+<meta name="description" content="Borehole siting, drilling, casing and pump installation in Midrand and surrounds. Send your location on WhatsApp and get a quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0E2433; --ink-2:#4A5B66; --sand:#F3EEE4; --sand-2:#E9E1D2; --paper:#FFFFFF;
+  --water:#2C8FC9; --water-soft:#DCEEF8; --ochre:#E8A33D; --ochre-deep:#C9821C; --ochre-soft:#FBEFD9;
+  --line:rgba(14,36,51,.12); --r:28px;
+  --display:'Bricolage Grotesque', 'Arial Narrow', Arial, sans-serif;
+  --serif:'Instrument Serif', Georgia, serif;
+  --body:'Inter', system-ui, Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--sand);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);line-height:1.04;letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4.2vw,3.2rem);font-weight:800}
+h2 em,h1 em{font-family:var(--serif);font-weight:400;font-style:italic;letter-spacing:0;color:var(--water)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ochre-deep);background:var(--ochre-soft);padding:6px 12px;border-radius:99px;margin-bottom:16px}
+.eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ochre)}
+.lede{color:var(--ink-2);max-width:56ch;margin-top:14px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:6px 6px 6px 22px;border-radius:99px;font-weight:600;font-size:16px;transition:transform .2s,background .2s}
+.btn .arr{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;flex:none}
+.btn-main{background:var(--ochre);color:var(--ink)}
+.btn-main .arr{background:var(--ink);color:#fff}
+.btn-main:hover{background:#F0B04E;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:1px solid var(--line);padding-right:22px}
+.btn-ghost:hover{transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+
+/* strip + header */
+.strip{background:var(--ink);color:#C9D6DE;font-size:13.5px}
+.strip .wrap{display:flex;justify-content:space-between;gap:16px;padding:8px 0}
+.strip a{color:#fff;font-weight:600}
+header.top{position:sticky;top:0;z-index:40;background:rgba(243,238,228,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:-.02em}
+.logo-mark{width:38px;height:38px;border-radius:11px;background:var(--ink);display:grid;place-items:center}
+.logo small{display:block;font-family:var(--body);font-weight:500;font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);margin-top:-2px}
+nav.links{display:flex;gap:28px;font-weight:500;font-size:15px}
+nav.links a:hover{color:var(--water)}
+.head-cta{display:flex;gap:10px;align-items:center}
+.pill-phone{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:15px}
+.pill-phone svg{width:16px;height:16px;color:var(--water)}
+.head-cta .btn{min-height:44px;padding:4px 4px 4px 18px;font-size:15px}
+.head-cta .btn .arr{width:36px;height:36px}
+
+/* hero */
+.hero{padding:28px 0 0}
+.hero-grid{display:grid;grid-template-columns:1.02fr 1fr;gap:28px;align-items:stretch}
+.hero-copy{padding:40px 0 24px}
+.hero h1{font-size:clamp(2.7rem,6.2vw,5.1rem);font-weight:800}
+.hero .lede{font-size:19px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.proof{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.proof span{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:14px;font-weight:500}
+.proof svg{width:16px;height:16px;color:var(--water)}
+.visual{position:relative;border-radius:var(--r);background:linear-gradient(180deg,#123247 0%,#0E2433 100%);overflow:hidden;min-height:560px;isolation:isolate}
+.visual svg.section{position:absolute;inset:0;width:100%;height:100%}
+.chip{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:13.5px;line-height:1.3;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.chip{background:rgba(14,36,51,.85)}}
+.chip b{display:block;font-family:var(--display);font-size:16px}
+.chip i{width:34px;height:34px;border-radius:10px;background:var(--ochre);display:grid;place-items:center;color:var(--ink);flex:none}
+.chip i svg{width:18px;height:18px}
+.chip.c1{top:20px;left:20px;max-width:215px}
+.chip.c2{bottom:22px;right:20px}
+
+/* stat bar */
+.stats{margin-top:28px;background:var(--ink);color:#fff;border-radius:var(--r);display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:26px 28px;border-left:1px solid rgba(255,255,255,.1)}
+.stat:first-child{border-left:0}
+.stat b{display:block;font-family:var(--display);font-weight:500;font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.1;color:#fff}
+.stat b span{color:var(--ochre)}
+.stat small{font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:#9FB3C0}
+
+section{padding:96px 0}
+.panel{background:var(--paper);border-radius:36px;padding:72px clamp(20px,5vw,64px)}
+.head-row{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:var(--sand);border-radius:22px;padding:28px;transition:transform .2s}
+.card:hover{transform:translateY(-3px)}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--water-soft);color:var(--water);display:grid;place-items:center;margin-bottom:18px}
+.ico svg{width:24px;height:24px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--ink-2);font-size:15.5px}
+
+/* services bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(210px,auto);gap:16px}
+.tile{position:relative;border-radius:24px;padding:26px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s;overflow:hidden}
+.tile:hover{transform:translateY(-3px)}
+.tile h3{font-size:22px}
+.tile p{color:var(--ink-2);font-size:15px;margin-top:8px}
+.tile .go{width:42px;height:42px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;align-self:flex-end;margin-top:18px}
+.tile .go svg{width:18px;height:18px}
+.tile.big{grid-column:span 2;grid-row:span 2;background:var(--ink);color:#fff;border:0}
+.tile.big p{color:#B9C9D3;font-size:16.5px;max-width:40ch}
+.tile.big h3{font-size:clamp(1.8rem,3vw,2.5rem)}
+.tile.big .go{border-color:rgba(255,255,255,.25)}
+.tile.big .depth{position:absolute;right:-20px;bottom:-30px;width:62%;opacity:.95}
+.tile.hot{background:var(--ochre);border:0}
+.tile.hot p{color:#3B2A0E}
+.tile.hot .go{background:var(--ink);color:#fff;border:0}
+.tile.wide{grid-column:span 2}
+.tag{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--water)}
+.tile.big .tag{color:var(--ochre)}
+.tile.hot .tag{color:var(--ink)}
+
+/* process */
+.process{background:var(--ink);color:#fff;border-radius:36px;padding:72px clamp(20px,5vw,64px);position:relative;overflow:hidden}
+.process::before{content:"";position:absolute;inset:auto -10% -60% auto;width:70%;aspect-ratio:1;background:radial-gradient(circle,rgba(44,143,201,.35),transparent 65%)}
+.process h2{color:#fff}
+.process .lede{color:#B9C9D3}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px;position:relative}
+.step{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:26px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.step .n{font-family:var(--display);font-size:52px;font-weight:300;line-height:1;color:var(--ochre)}
+.step h3{font-size:21px;margin:18px 0 8px}
+.step p{color:#B9C9D3;font-size:15px}
+
+/* work */
+.work{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.job{border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);transition:transform .2s}
+.job:hover{transform:translateY(-3px)}
+.job .ph{aspect-ratio:4/3;position:relative;display:grid;place-items:center}
+.job:first-child .ph{aspect-ratio:auto;height:100%;min-height:340px}
+.job:first-child{display:grid;grid-template-rows:1fr auto}
+.job .ph span{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);font-size:12.5px;font-weight:600;padding:6px 10px;border-radius:99px}
+.job .meta{padding:18px 20px}
+.job .meta b{font-family:var(--display);font-size:18px}
+.job .tags{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.job .tags i{font-style:normal;font-size:12.5px;background:var(--sand);padding:4px 10px;border-radius:99px;color:var(--ink-2)}
+.ph1{background:linear-gradient(160deg,#B9824B,#7A5130 55%,#3D2A1B)}
+.ph2{background:linear-gradient(160deg,#8FB6CC,#3C7EA6 60%,#1D4660)}
+.ph3{background:linear-gradient(160deg,#D8C3A0,#A98A5E 60%,#6E5536)}
+.ph svg{width:46%;opacity:.9}
+.note{font-size:13.5px;color:var(--ink-2);margin-top:18px}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:40px;align-items:start}
+details{background:var(--sand);border-radius:18px;padding:0 22px;margin-bottom:12px}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:64px;font-weight:600;font-size:17px}
+summary::-webkit-details-marker{display:none}
+summary .pm{width:30px;height:30px;border-radius:50%;background:#fff;display:grid;place-items:center;flex:none;transition:transform .25s}
+details[open] summary .pm{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--ink-2);font-size:15.5px}
+.contact-card{background:var(--ink);color:#fff;border-radius:24px;padding:30px;margin-top:28px}
+.contact-card p{color:#B9C9D3;font-size:15px;margin:8px 0 20px}
+
+/* quote */
+.quote{display:grid;grid-template-columns:1fr 1.15fr;gap:40px;align-items:start}
+form.q{background:#fff;border-radius:28px;padding:30px;display:grid;gap:14px;border:1px solid var(--line)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:grid;gap:6px;font-size:14px;font-weight:600}
+input,select,textarea{font:inherit;font-size:16px;min-height:50px;padding:12px 14px;border-radius:14px;border:1px solid rgba(14,36,51,.2);background:var(--sand);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--water);outline-offset:2px}
+.loc{display:flex;align-items:center;gap:10px;min-height:50px;padding:0 16px;border-radius:14px;border:1px dashed var(--water);background:var(--water-soft);color:var(--ink);font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.loc svg{width:18px;height:18px;color:var(--water)}
+.loc.ok{border-style:solid;background:#E4F4EA;border-color:#2E9A5B}
+form .btn{border:0;cursor:pointer;justify-content:space-between;width:100%}
+.err{color:#B3261E;font-size:13.5px;min-height:1em}
+.points{display:grid;gap:14px;margin-top:28px}
+.points div{display:flex;gap:14px;align-items:flex-start}
+.points .ico{margin:0;width:42px;height:42px;flex:none}
+
+/* final cta */
+.final{background:var(--ink);color:#fff;border-radius:36px;padding:80px clamp(20px,5vw,64px);text-align:center;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;left:50%;top:-40%;width:80%;aspect-ratio:1;transform:translateX(-50%);background:radial-gradient(circle,rgba(232,163,61,.22),transparent 60%)}
+.final h2{color:#fff;font-size:clamp(2.2rem,5vw,3.8rem);position:relative}
+.final p{color:#B9C9D3;margin:14px auto 0;max-width:50ch;position:relative}
+.final .hero-ctas{justify-content:center;position:relative}
+.final .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+.assure{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:30px;font-size:14px;color:#C9D6DE;position:relative}
+.assure span{display:inline-flex;gap:8px;align-items:center}
+.assure svg{width:16px;height:16px;color:var(--ochre)}
+
+footer{padding:64px 0 110px;font-size:15px;color:var(--ink-2)}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+.foot h4{font-family:var(--display);font-size:16px;color:var(--ink);margin-bottom:10px}
+.foot li{list-style:none;margin-bottom:6px}
+.foot a:hover{color:var(--water)}
+.copy{border-top:1px solid var(--line);margin-top:40px;padding-top:20px;font-size:13.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* mobile bar */
+.mbar{display:none}
+
+/* reveal + motion */
+.rv{opacity:1}
+@media (prefers-reduced-motion:no-preference){
+  .js .rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+  .js .rv.in{opacity:1;transform:none}
+  .drill-line{stroke-dasharray:330;stroke-dashoffset:330;animation:drill 2.4s .3s cubic-bezier(.6,.05,.3,1) forwards}
+  .bit{animation:bit 2.4s .3s cubic-bezier(.6,.05,.3,1) both}
+  .rise{animation:rise 2.8s linear infinite}
+  .rise.d2{animation-delay:.9s}.rise.d3{animation-delay:1.8s}
+  .ripple{animation:ripple 3s ease-in-out infinite}
+  .hs{opacity:0;animation:fade .5s forwards}
+  .hs1{animation-delay:1.6s}.hs2{animation-delay:1.9s}.hs3{animation-delay:2.2s}.hs4{animation-delay:2.5s}
+  @keyframes drill{to{stroke-dashoffset:0}}
+  @keyframes bit{from{transform:translateY(-330px)}to{transform:none}}
+  @keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:1}85%{opacity:1}100%{transform:translateY(-250px);opacity:0}}
+  @keyframes ripple{0%,100%{transform:translateX(0)}50%{transform:translateX(-14px)}}
+  @keyframes fade{to{opacity:1}}
+}
+
+@media (max-width:1020px){
+  nav.links{display:none}
+  .hero-grid,.faq-grid,.quote{grid-template-columns:1fr}
+  .visual{min-height:480px}
+  .bento{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .work{grid-template-columns:1fr 1fr}
+  .job:first-child{grid-column:span 2}
+  .job:first-child .ph{min-height:260px}
+  .foot{grid-template-columns:1fr 1fr}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .strip .hide-s{display:none}
+  .pill-phone{display:none}
+  .head-cta .btn{padding-left:16px}
+  .hero-copy{padding:20px 0 8px}
+  .hero .lede{font-size:17px}
+  .hero-ctas .btn{width:100%;justify-content:space-between}
+  .hero-ctas .btn-ghost{justify-content:center}
+  .visual{min-height:0;aspect-ratio:1/1}
+  .chip{padding:8px 10px;font-size:12.5px}
+  .chip span{display:none}
+  .chip.c1{top:auto;bottom:14px;left:14px;right:auto}
+  .chip i{width:30px;height:30px}
+  .chip::after{font-family:var(--display);font-weight:700;font-size:14px}
+  .chip.c1::after{content:"Siting first"}
+  .chip.c2::after{content:"Pump fitted"}
+  .hs{display:none}
+  .chip.c2{bottom:14px;right:14px}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat{padding:20px}
+  .stat:nth-child(3){border-left:0}
+  .stat:nth-child(n+3){border-top:1px solid rgba(255,255,255,.1)}
+  section{padding:64px 0}
+  .panel,.process,.final{border-radius:26px;padding:48px 20px}
+  .why,.bento,.steps,.work,.row,.foot{grid-template-columns:1fr}
+  .tile.big,.tile.wide,.job:first-child{grid-column:auto}
+  .tile.big{grid-row:auto;min-height:340px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;position:fixed;left:10px;right:10px;bottom:10px;z-index:50;background:var(--ink);border-radius:20px;padding:8px;box-shadow:0 10px 30px rgba(14,36,51,.35)}
+  .mbar a{min-height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:600;font-size:14.5px;color:#fff;background:rgba(255,255,255,.1)}
+  .mbar a.q{background:var(--ochre);color:var(--ink)}
+  .mbar svg{width:17px;height:17px}
+  .hide-m{display:none}
+  .layers-list{display:grid}
+}
+.layers-list{display:none;gap:8px;margin-top:12px;font-size:14px}
+.layers-list span{display:flex;gap:10px;align-items:center}
+.layers-list i{width:12px;height:12px;border-radius:4px;flex:none}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4 5.2 5.2 0 0 0 3.1.6 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-6.2-7-12a7 7 0 1 1 14 0c0 5.8-7 12-7 12Z"/><circle cx="12" cy="9" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m8.8 12 2.2 2.2 4.3-4.4"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></symbol>
+  <symbol id="i-rig" viewBox="0 0 48 48"><path fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" d="M24 4 15 38h18L24 4Zm-6 22h12M20 16h8M10 38h28v6H10zM24 38v6"/></symbol>
+</svg>
+
+<div class="strip"><div class="wrap">
+  <span>Borehole drilling in Midrand and surrounds <span class="hide-s">· Free site visit and quote</span></span>
+  <a href="tel:+27735717331">073 571 7331</a>
+</div></div>
+
+<header class="top"><div class="wrap">
+  <a href="#top" class="logo" aria-label="Tsubies Borehole Drilling home">
+    <span class="logo-mark"><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-rig"/></svg></span>
+    <span>Tsubies<small>Borehole Drilling</small></span>
+  </a>
+  <nav class="links" aria-label="Main">
+    <a href="#services">Services</a><a href="#process">How it works</a><a href="#work">Our work</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="head-cta">
+    <a class="pill-phone" href="tel:+27735717331"><svg aria-hidden="true"><use href="#i-phone"/></svg>073 571 7331</a>
+    <a class="btn btn-main" href="#quote">Get a quote<span class="arr"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+  </div>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Midrand borehole specialists</span>
+        <h1>Your own water, <em>straight</em> from the ground.</h1>
+        <p class="lede">We site, drill, case and fit the pump, so you get water you can rely on, even when the municipal supply goes off.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-main" href="#quote">Get a free quote<span class="arr"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn-ghost" href="https://wa.me/27735717331?text=Hi%20Tsubies%2C%20I%27d%20like%20a%20quote%20for%20a%20borehole." target="_blank" rel="noopener"><svg aria-hidden="true" style="color:#25D366"><use href="#i-wa"/></svg>WhatsApp us</a>
+        </div>
+        <div class="proof">
+          <span><svg aria-hidden="true"><use href="#i-pin"/></svg>Send your location, get a quote</span>
+          <span><svg aria-hidden="true"><use href="#i-check"/></svg>Free site visit</span>
+        </div>
+      </div>
+
+      <div class="visual" role="img" aria-label="Cross-section of a borehole: drilling rig on the surface, steel casing through soil and clay, and a submersible pump in water-bearing rock.">
+        <svg class="section" viewBox="0 0 600 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16405A"/><stop offset="1" stop-color="#1E5675"/></linearGradient>
+            <linearGradient id="aq" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2C8FC9"/><stop offset="1" stop-color="#1A5D86"/></linearGradient>
+            <pattern id="rock" width="28" height="18" patternUnits="userSpaceOnUse"><path d="M0 9h28M14 0v9M0 18V9" stroke="rgba(0,0,0,.18)" stroke-width="1.2" fill="none"/></pattern>
+            <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="4" cy="5" r="1.6" fill="rgba(255,255,255,.18)"/><circle cx="11" cy="11" r="1.2" fill="rgba(0,0,0,.18)"/></pattern>
+          </defs>
+          <rect width="600" height="160" fill="url(#sky)"/>
+          <circle cx="500" cy="62" r="26" fill="#E8A33D" opacity=".9"/>
+          <!-- layers -->
+          <rect y="160" width="600" height="60" fill="#8A5A34"/><rect y="160" width="600" height="60" fill="url(#dots)"/>
+          <rect y="220" width="600" height="90" fill="#B07A48"/>
+          <rect y="310" width="600" height="80" fill="#7B6A5B"/><rect y="310" width="600" height="80" fill="url(#rock)"/>
+          <rect y="390" width="600" height="110" fill="url(#aq)"/><rect y="390" width="600" height="110" fill="url(#rock)" opacity=".6"/>
+          <g class="ripple"><path d="M-20 392c20-6 40-6 60 0s40 6 60 0 40-6 60 0 40 6 60 0 40-6 60 0 40 6 60 0 40-6 60 0 40 6 60 0 40-6 60 0 40 6 60 0 40-6 60 0" stroke="#9ED3F0" stroke-width="2.5" fill="none" opacity=".8"/></g>
+          <rect y="500" width="600" height="100" fill="#4B4440"/><rect y="500" width="600" height="100" fill="url(#rock)"/>
+          <!-- ground line -->
+          <path d="M0 160h600" stroke="#5E3D22" stroke-width="4"/>
+          <!-- rig -->
+          <g transform="translate(232 36)">
+            <path d="M28 0 6 118h44L28 0Z" fill="none" stroke="#F3EEE4" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M16 70h24M21 42h14M12 96h32" stroke="#F3EEE4" stroke-width="3"/>
+            <rect x="-28" y="104" width="112" height="22" rx="5" fill="#E8A33D"/>
+            <circle cx="-8" cy="128" r="9" fill="#0E2433" stroke="#F3EEE4" stroke-width="3"/>
+            <circle cx="64" cy="128" r="9" fill="#0E2433" stroke="#F3EEE4" stroke-width="3"/>
+          </g>
+          <!-- tank -->
+          <g transform="translate(420 86)">
+            <rect x="0" y="0" width="70" height="74" rx="10" fill="#2F7D4F"/>
+            <path d="M0 18h70M0 38h70M0 58h70" stroke="rgba(255,255,255,.18)" stroke-width="2"/>
+            <rect x="-4" y="-6" width="78" height="10" rx="5" fill="#25663F"/>
+          </g>
+          <path d="M268 152h0V142h152" stroke="#C9D6DE" stroke-width="4" fill="none"/>
+          <!-- casing + hole -->
+          <rect x="256" y="160" width="24" height="230" fill="#0E2433" opacity=".55"/>
+          <path class="drill-line" d="M268 160V490" stroke="#C9D6DE" stroke-width="20" stroke-linecap="butt" fill="none" opacity=".35"/>
+          <path d="M257 160v230M279 160v230" stroke="#DDE6EC" stroke-width="3"/>
+          <g class="bit"><path d="M258 482h20l-10 16z" fill="#E8A33D"/></g>
+          <!-- pump -->
+          <rect x="260" y="420" width="16" height="44" rx="4" fill="#E8A33D"/>
+          <path d="M268 420V170" stroke="#9ED3F0" stroke-width="2.5" stroke-dasharray="3 6"/>
+          <circle class="rise" cx="268" cy="416" r="3.5" fill="#BFE6FA"/>
+          <circle class="rise d2" cx="268" cy="416" r="3.5" fill="#BFE6FA"/>
+          <circle class="rise d3" cx="268" cy="416" r="3.5" fill="#BFE6FA"/>
+          <!-- hotspots -->
+          <g class="hs hs1" font-family="Inter, Arial" font-size="14" font-weight="600" fill="#fff">
+            <circle cx="280" cy="250" r="5" fill="#E8A33D"/><path d="M285 250h70" stroke="#fff" stroke-width="1.2"/>
+            <rect x="356" y="236" width="128" height="28" rx="14" fill="rgba(14,36,51,.75)"/><text x="370" y="255">Steel casing</text>
+          </g>
+          <g class="hs hs2" font-family="Inter, Arial" font-size="14" font-weight="600" fill="#fff">
+            <circle cx="276" cy="442" r="5" fill="#fff"/><path d="M281 442h80" stroke="#fff" stroke-width="1.2"/>
+            <rect x="362" y="428" width="168" height="28" rx="14" fill="rgba(14,36,51,.75)"/><text x="376" y="447">Submersible pump</text>
+          </g>
+          <g class="hs hs3" font-family="Inter, Arial" font-size="14" font-weight="600" fill="#fff">
+            <circle cx="150" cy="430" r="5" fill="#fff"/><path d="M145 430H96v-24" stroke="#fff" stroke-width="1.2" fill="none"/>
+            <rect x="26" y="376" width="160" height="28" rx="14" fill="rgba(14,36,51,.75)"/><text x="40" y="395">Water-bearing rock</text>
+          </g>
+          <g class="hs hs4" font-family="Inter, Arial" font-size="14" font-weight="600" fill="#fff">
+            <circle cx="455" cy="120" r="5" fill="#E8A33D"/><path d="M455 125v30" stroke="#fff" stroke-width="1.2"/>
+            <rect x="404" y="172" width="104" height="28" rx="14" fill="rgba(14,36,51,.75)"/><text x="418" y="191">Your tank</text>
+          </g>
+        </svg>
+        <div class="chip c1"><i><svg aria-hidden="true"><use href="#i-layers"/></svg></i><span><b>Siting first</b>We find the best spot before we drill</span></div>
+        <div class="chip c2"><i><svg aria-hidden="true"><use href="#i-drop"/></svg></i><span><b>Pump fitted</b>Water to your tank, ready to use</span></div>
+      </div>
+    </div>
+    <div class="layers-list" aria-hidden="true">
+      <span><i style="background:#B07A48"></i>Soil and clay: lined with steel casing</span>
+      <span><i style="background:#2C8FC9"></i>Water-bearing rock: where the pump sits</span>
+    </div>
+
+    <div class="stats rv">
+      <div class="stat"><b>Free</b><small>Site visit and quote</small></div>
+      <div class="stat"><b>1<span>-tap</span></b><small>Quote on WhatsApp</small></div>
+      <div class="stat"><b>4<span> in 1</span></b><small>Siting, drilling, casing, pump</small></div>
+      <div class="stat"><b>Midrand</b><small>And surrounding areas</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap panel">
+    <div class="head-row rv">
+      <div><span class="eyebrow">Why Tsubies</span><h2>One team, from <em>first look</em> to first water.</h2></div>
+      <p class="lede" style="margin:0">You deal with the same people from the site visit to the day the tap runs. No passing you between contractors.</p>
+    </div>
+    <div class="why">
+      <div class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#i-layers"/></svg></div><h3>We site before we drill</h3><p>A proper look at your ground first, so we drill where water is most likely and you don't pay for guesswork.</p></div>
+      <div class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Built to last</h3><p>Steel casing through the loose layers keeps the hole open and your water clean for years.</p></div>
+      <div class="card rv"><div class="ico"><svg aria-hidden="true"><use href="#i-clock"/></svg></div><h3>Clear quote, no surprises</h3><p>You see what's included and what it costs before we start. Questions answered on WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" style="padding-top:0">
+  <div class="wrap">
+    <div class="head-row rv">
+      <div><span class="eyebrow">Services</span><h2>Everything for a <em>working</em> borehole.</h2></div>
+      <a class="btn btn-ghost" href="#quote">Ask about your property</a>
+    </div>
+    <div class="bento">
+      <a href="#quote" class="tile big rv">
+        <div><span class="tag">Main service</span><h3 style="margin-top:10px">Borehole drilling</h3><p>Domestic, farm and business boreholes drilled to water, with casing set through the soft layers.</p></div>
+        <svg class="depth" viewBox="0 0 300 220" aria-hidden="true"><rect y="20" width="300" height="50" fill="#8A5A34" opacity=".7"/><rect y="70" width="300" height="60" fill="#B07A48" opacity=".55"/><rect y="130" width="300" height="90" fill="#2C8FC9" opacity=".55"/><path d="M150 20v190" stroke="#E8A33D" stroke-width="10"/><path d="M150 0v20" stroke="#F3EEE4" stroke-width="4"/></svg>
+        <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a href="#quote" class="tile rv"><div><span class="tag">Step one</span><h3 style="margin-top:8px">Borehole siting</h3><p>We check your ground and mark the best spot to drill.</p></div><span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a href="#quote" class="tile hot rv"><div><span class="tag">Most asked</span><h3 style="margin-top:8px">Pump installation</h3><p>Submersible pump, cabling and pipe to your tank.</p></div><span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a href="#quote" class="tile rv"><div><span class="tag">Peace of mind</span><h3 style="margin-top:8px">Yield testing</h3><p>Know how much water your borehole gives before you rely on it.</p></div><span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a href="#quote" class="tile rv"><div><span class="tag">Already have one?</span><h3 style="margin-top:8px">Repairs and servicing</h3><p>Pump not pushing water? We find the fault and fix it.</p></div><span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="padding-top:0">
+  <div class="wrap process">
+    <div class="rv"><span class="eyebrow">How it works</span><h2>From WhatsApp to water in <em>four steps</em>.</h2><p class="lede">You send your location from your phone. We take it from there.</p></div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>Send your location</h3><p>Tap "Get a quote", share your pin and tell us what you need.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>Site visit</h3><p>We come out, look at the ground and pick the best spot to drill.</p></div>
+      <div class="step rv"><div class="n">03</div><h3>Drill and case</h3><p>We drill to water and line the hole with steel casing.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>Pump and water</h3><p>Pump fitted, piped to your tank, tested. Your water is on.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="work" style="padding-top:0">
+  <div class="wrap panel">
+    <div class="head-row rv">
+      <div><span class="eyebrow">Our work</span><h2>Recent <em>boreholes</em>.</h2></div>
+      <p class="lede" style="margin:0">A look at jobs around Midrand. Every borehole is different, and so is every quote.</p>
+    </div>
+    <div class="work">
+      <div class="job rv"><div class="ph ph1"><svg viewBox="0 0 48 48" aria-hidden="true"><use href="#i-rig"/></svg><span>Drilling day</span></div><div class="meta"><b>Home borehole, Midrand</b><div class="tags"><i>Residential</i><i>Drilling + pump</i></div></div></div>
+      <div class="job rv"><div class="ph ph2"><svg viewBox="0 0 24 24" style="width:30%;color:#fff" aria-hidden="true"><use href="#i-drop"/></svg><span>First water</span></div><div class="meta"><b>Smallholding</b><div class="tags"><i>Yield test</i></div></div></div>
+      <div class="job rv"><div class="ph ph3"><svg viewBox="0 0 24 24" style="width:30%;color:#fff" aria-hidden="true"><use href="#i-shield"/></svg><span>Pump service</span></div><div class="meta"><b>Business premises</b><div class="tags"><i>Repair</i></div></div></div>
+    </div>
+    <p class="note">Sample layout: your own job photos go here.</p>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <span class="eyebrow">Questions</span><h2>Before you <em>drill</em>.</h2>
+      <p class="lede">The things most people ask us first. Anything else, ask on WhatsApp.</p>
+      <div class="contact-card">
+        <h3 style="font-size:22px">Talk to us directly</h3>
+        <p>Send a voice note, a photo of your yard or your location. We'll get back to you.</p>
+        <div class="hero-ctas" style="margin-top:0">
+          <a class="btn btn-main" href="https://wa.me/27735717331" target="_blank" rel="noopener">WhatsApp<span class="arr"><svg aria-hidden="true"><use href="#i-wa"/></svg></span></a>
+          <a class="btn btn-ghost" href="tel:+27735717331" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.3)">073 571 7331</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <details class="rv" open><summary>How much does a borehole cost?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>It depends mostly on how deep we drill, how much casing is needed and which pump suits you. After the site visit you get a clear quote with each part listed.</p></details>
+      <details class="rv"><summary>How long does it take?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>It depends on your ground and the depth. We'll give you a time frame with your quote, so you know when to expect water.</p></details>
+      <details class="rv"><summary>What if there's no water?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>That's why we site first: it lowers the risk. We'll explain exactly how it works for your property before any drilling starts.</p></details>
+      <details class="rv"><summary>Do I need permission to drill?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>It depends on your property and how you'll use the water. We'll tell you what applies to you during the site visit.</p></details>
+      <details class="rv"><summary>Can you fix my existing borehole?<span class="pm"><svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M1 7h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></summary><p>Yes. Send us what's happening (no water, low pressure, pump tripping) and we'll come and find the fault.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="quote" style="padding-top:0">
+  <div class="wrap panel quote">
+    <div class="rv">
+      <span class="eyebrow">Free quote</span><h2>Tell us where. We'll tell you <em>what it takes</em>.</h2>
+      <p class="lede">Fill this in and it opens WhatsApp with everything ready to send, including your pin.</p>
+      <div class="points">
+        <div><span class="ico"><svg aria-hidden="true"><use href="#i-pin"/></svg></span><p><b>Share your location</b><br><span style="color:var(--ink-2)">One tap. No typing your address.</span></p></div>
+        <div><span class="ico"><svg aria-hidden="true"><use href="#i-wa"/></svg></span><p><b>Goes straight to WhatsApp</b><br><span style="color:var(--ink-2)">Your request lands on our phone, ready to answer.</span></p></div>
+        <div><span class="ico"><svg aria-hidden="true"><use href="#i-check"/></svg></span><p><b>Free site visit</b><br><span style="color:var(--ink-2)">We come out before we quote.</span></p></div>
+      </div>
+    </div>
+    <form class="q rv" id="qform" novalidate>
+      <div class="row">
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row">
+        <label>Suburb<input name="suburb" autocomplete="address-level2" placeholder="e.g. Midrand"></label>
+        <label>What do you need?<select name="service">
+          <option>New borehole</option><option>Borehole siting</option><option>Pump installation</option><option>Yield test</option><option>Repair or service</option><option>Not sure yet</option>
+        </select></label>
+      </div>
+      <label>Property type<select name="property"><option>Home</option><option>Smallholding or farm</option><option>Business</option><option>Estate or complex</option></select></label>
+      <button type="button" class="loc" id="locbtn"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>Add my location</span></button>
+      <label>Anything else?<textarea name="msg" placeholder="e.g. Want water for the house and garden"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn btn-main" type="submit">Send on WhatsApp<span class="arr"><svg aria-hidden="true"><use href="#i-wa"/></svg></span></button>
+    </form>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap final rv">
+    <h2>Ready for water you <em style="color:var(--ochre)">control</em>?</h2>
+    <p>Send your location now and we'll arrange a free site visit.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-main" href="#quote">Get a free quote<span class="arr"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+      <a class="btn btn-ghost" href="tel:+27735717331"><svg aria-hidden="true"><use href="#i-phone"/></svg>073 571 7331</a>
+    </div>
+    <div class="assure">
+      <span><svg aria-hidden="true"><use href="#i-check"/></svg>Free site visit</span>
+      <span><svg aria-hidden="true"><use href="#i-check"/></svg>Clear written quote</span>
+      <span><svg aria-hidden="true"><use href="#i-check"/></svg>Fast reply on WhatsApp</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="foot">
+    <div><a href="#top" class="logo"><span class="logo-mark"><svg width="22" height="22" viewBox="0 0 48 48" aria-hidden="true"><use href="#i-rig"/></svg></span><span>Tsubies<small>Borehole Drilling</small></span></a><p style="margin-top:14px;max-width:32ch">Borehole siting, drilling and pump installation in Midrand and surrounds.</p></div>
+    <div><h4>Contact</h4><ul><li><a href="tel:+27735717331">073 571 7331</a></li><li><a href="https://wa.me/27735717331" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+    <div><h4>Services</h4><ul><li>Borehole drilling</li><li>Siting</li><li>Pump installation</li><li>Repairs</li></ul></div>
+    <div><h4>Areas</h4><ul><li>Midrand</li><li>And surrounding areas</li></ul></div>
+  </div>
+  <div class="copy"><span>© 2026 Tsubies Borehole Drilling</span><span>Sample site by ISO</span></div>
+</div></footer>
+
+<nav class="mbar" aria-label="Quick contact">
+  <a href="tel:+27735717331"><svg aria-hidden="true"><use href="#i-phone"/></svg>Call</a>
+  <a href="https://wa.me/27735717331" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp</a>
+  <a class="q" href="#quote">Get a quote</a>
+</nav>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+  var io=new IntersectionObserver(function(en){en.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e,i){e.style.transitionDelay=((i%4)*70)+'ms';io.observe(e)});
+})();
+(function(){
+  var f=document.getElementById('qform'),err=document.getElementById('err'),btn=document.getElementById('locbtn'),pin='';
+  btn.addEventListener('click',function(){
+    if(!navigator.geolocation){btn.querySelector('span').textContent='Location not available: add your suburb';return}
+    btn.querySelector('span').textContent='Finding you...';
+    navigator.geolocation.getCurrentPosition(function(p){
+      pin='https://maps.google.com/?q='+p.coords.latitude.toFixed(5)+','+p.coords.longitude.toFixed(5);
+      btn.classList.add('ok');btn.querySelector('span').textContent='Location added';
+    },function(){btn.querySelector('span').textContent='Couldn\'t get location: add your suburb'},{enableHighAccuracy:true,timeout:10000});
+  });
+  f.addEventListener('input',function(){err.textContent=''});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new FormData(f),name=(d.get('name')||'').trim(),phone=(d.get('phone')||'').trim(),sub=(d.get('suburb')||'').trim();
+    if(!name||!phone){err.textContent='Please add your name and phone number.';return}
+    if(!sub&&!pin){err.textContent='Add your suburb or tap "Add my location".';return}
+    var t='Hi Tsubies, I\'d like a quote.\n\nName: '+name+'\nPhone: '+phone+'\nNeed: '+d.get('service')+'\nProperty: '+d.get('property')+(sub?'\nSuburb: '+sub:'')+(pin?'\nLocation: '+pin:'')+((d.get('msg')||'').trim()?'\n\n'+d.get('msg').trim():'');
+    window.open('https://wa.me/27735717331?text='+encodeURIComponent(t),'_blank','noopener');
+  });
+})();
+</script>
+</body>
+</html>
